@@ -1,0 +1,12 @@
+# Keep local/private content out of the Docker build context.
+.git
+payload
+.env
+.env.*
+!.env.example
+
+# OS/editor files.
+**/.DS_Store
+**/Thumbs.db
+**/*.swp
+**/*~

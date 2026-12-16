@@ -1,0 +1,15 @@
+# User-provided lab scripts may contain private code or credentials.
+# Keep the public payload mount point and its documentation tracked.
+/payload/*
+!/payload/README.md
+
+# Local Compose configuration and environment variables.
+.env
+.env.*
+!.env.example
+
+# OS/editor files.
+.DS_Store
+Thumbs.db
+*.swp
+*~
